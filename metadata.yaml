@@ -1,0 +1,6 @@
+name: astrbot_plugin_tarot
+desc: 塔罗牌抽牌占卜插件。内置完整 78 张塔罗牌数据（22 大阿卡纳 + 56 小阿卡纳），支持单张指引、三张牌阵、凯尔特十字，正逆位随机，并提供 LLM 工具让 AI 为你解读牌面。
+author: AstrBot Plugin Dev
+version: 1.0.0
+display_name: 塔罗占卜
+short_desc: 78 张塔罗牌抽牌占卜，多种牌阵，支持 AI 解读

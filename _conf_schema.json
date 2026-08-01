@@ -1,0 +1,14 @@
+{
+  "enable_reversed": {
+    "description": "是否启用逆位",
+    "type": "bool",
+    "default": true,
+    "hint": "关闭后所有抽牌均为正位"
+  },
+  "reversed_probability": {
+    "description": "逆位出现概率 (0.0-1.0)",
+    "type": "float",
+    "default": 0.5,
+    "hint": "仅在启用逆位时生效，默认 0.5 表示正逆位各半"
+  }
+}
